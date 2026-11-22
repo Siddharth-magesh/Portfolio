@@ -1,0 +1,469 @@
+\documentclass[10pt,letterpaper]{article}
+
+% Compact, paragraph-based portfolio with continuous page flow.
+\usepackage[left=0.65in,right=0.65in,top=0.65in,bottom=0.65in,
+  headheight=14pt,headsep=12pt,footskip=22pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+
+% Dense but readable paragraphs; avoid isolated opening or closing lines.
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt plus 0.5pt minus 0.5pt}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\urlstyle{same}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+% Wrapping title column prevents long names from colliding with dates.
+% Reserve room for the heading, affiliation, and opening body lines.
+\newcommand{\entry}[3]{%
+  \par\addvspace{4pt}\Needspace{4\baselineskip}%
+  {\setlength{\tabcolsep}{0pt}%
+   \begin{tabularx}{\linewidth}{@{}>{\bfseries}X@{\hspace{10pt}}r@{}}%
+     #1 & {\small #2}\\
+   \end{tabularx}}\nopagebreak\par\vspace{-4pt}%
+  {\small\itshape #3}\par\nopagebreak
+}
+\newcommand{\sep}{\enspace|\enspace}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Siddharth Magesh}
+\fancyhead[R]{\small Research and Experience Portfolio}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{firstpage}{%
+  \fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+\hypersetup{
+  pdftitle={Siddharth Magesh - Research and Experience Portfolio},
+  pdfauthor={Siddharth Magesh}
+}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+% Profile, education, and professional experience.
+\begin{center}
+  {\LARGE\bfseries Siddharth Magesh}\\[3pt]
+  {\normalsize Research and Experience Portfolio}\\[3pt]
+  M.S. Computer Science, University of Southern California\sep Los Angeles, CA\\[2pt]
+  \href{mailto:smagesh@usc.edu}{smagesh@usc.edu}\sep +1 213-527-8060\sep
+  \href{https://www.linkedin.com/in/siddharth-magesh}{LinkedIn}\sep
+  \href{https://github.com/Siddharth-magesh}{GitHub}\sep
+  \href{https://siddharth-magesh.me}{Website}
+\end{center}
+\vspace{-8pt}
+
+\section*{Professional Profile}
+
+Master's student in Computer Science at the University of Southern
+California with a background in Artificial Intelligence and Data
+Science. Research interests include trustworthy AI, language-model
+verification, agent authorization, optimization and generalization,
+and human--AI reasoning. Current projects investigate verifier
+diversity across autoregressive and diffusion language models,
+policy-bounded permissions for tool-using agents, input-space
+stability in Sharpness-Aware Minimization, and the influence of
+AI-assisted learning on independent mathematical reasoning. Previous research experience includes adapting vision--language
+models to large-scale neuroscience imaging at the Sudha
+Gopalakrishnan Brain Centre, IIT Madras. Engineering experience spans
+multi-agent systems, reusable Python packages, edge computer vision,
+and backend infrastructure. Across these areas, my work combines
+experimental machine learning with model pipelines, evaluation
+harnesses, permission controls, APIs, and reproducible workflows.
+
+\section*{Education}
+
+\entry
+{University of Southern California}
+{Expected May 2028}
+{Master of Science in Computer Science, Los Angeles, CA}
+
+Relevant coursework: Machine Learning (CSCI 567) and Natural
+Language Processing (CSCI 544).
+
+\entry
+{Velammal Engineering College, Anna University}
+{May 2026}
+{B.Tech. in Artificial Intelligence and Data Science, Chennai, India}
+
+CGPA: 8.97/10.0. Honors in Full Stack Development.
+
+\entry
+{Indian Institute of Technology Madras}
+{2022--2026}
+{Diploma in Data Science}
+
+\section*{Research and Professional Experience}
+
+\entry{Graduates Rising in Data Science (GRIDS), USC}
+{September 2026--Present}
+{Researcher --- Policy-Bounded Authorization and Approval Learning for Tool-Using LLM Agents}
+
+Developing policy-bounded authorization for tool-using agents,
+with primary responsibility for the Gatekeeper workstream and its
+integration with an external permission controller. Contributing
+evaluation workflows for scoped approvals, policy enforcement,
+and agent-action validation.
+
+\entry{FoRT-ML Lab, University of Southern California}
+{2026--Present}
+{Researcher}
+
+Investigating input-space stability and generalization in
+Sharpness-Aware Minimization, and developing a study of how
+generative AI assistance affects independent mathematical
+reasoning and transfer.
+
+\entry{USC AI Trust Lab}
+{Planned}
+{Prospective Research Contributor --- Agentic Trust Evaluation Suite}
+
+Preparing to contribute to an evaluation suite for tool-using
+agents, with emphasis on task completion, authorization,
+appropriate autonomy, transparency, and guardrail compliance.
+
+\entry{Sudha Gopalakrishnan Brain Centre, IIT Madras}
+{December 2025--February 2026}
+{Large Language Model Researcher}
+
+Worked with OpenCLIP and BLIP-2 on million-scale histology imaging
+datasets for neuroscience research. Contributions included
+multimodal preprocessing, image--text alignment, model fine-tuning,
+and inference workflows using NVIDIA DGX A100 infrastructure.
+Also developed internal AI tools and RESTful APIs supporting
+research workflows.
+
+\entry{Scrapify Ecotech}
+{2024--2025}
+{AI Research Intern --- EcoFloater Project}
+
+Developed computer-vision models for aquatic debris detection and
+onboard perception for an autonomous river-cleaning platform.
+Worked with YOLO-based detection, Vision Transformer approaches,
+and RealSense depth sensing. Deployed inference on NVIDIA Jetson
+Nano to support perception under onboard compute constraints.
+
+\entry{Inspire Solutions --- Aladipattiyan Karupatti Coffee}
+{2023--2024}
+{AI/ML Intern}
+
+Built machine-learning applications supporting stock analysis and
+supply verification in restaurant operations. Developed
+computer-vision workflows for automated cleanliness assessment
+and real-time shelf inventory monitoring.
+
+\entry{WebOps Club, Velammal Engineering College}
+{2024--2026}
+{Vice Chairman and Lead Backend Developer}
+
+Led a 17-member student team working on the college website and
+backend services. Developed and maintained more than 50 REST API
+endpoints using the MERN stack. Contributed authentication,
+role-based access controls, AWS deployment, and CI/CD practices,
+and mentored students through workshops and technical
+documentation.
+
+\entry{Youth Red Cross, Velammal Engineering College}
+{2022--2025}
+{Volunteer, Joint Secretary, and Technical Head}
+
+Progressed through volunteer and leadership roles while supporting
+organizational activities. Built LifeConnect and internal software
+for operational coordination.
+
+% Verification, authorization, and agent evaluation.
+\section*{Research Projects}
+
+\entry{Autoregressive--Diffusion Answer Verification}
+{September 2026--Present}
+{USC CSCI 544 Research Project}
+
+Investigating whether combining autoregressive and diffusion
+language-model verifiers reduces correlated verification errors
+compared with combining autoregressive models from different model
+families. The project examines whether differences in generation
+paradigm produce complementary judgments and improve combined
+reliability when evaluating candidate solutions. Built configurable autoregressive inference and evaluation
+components using paired correct and incorrect solutions, isolated
+prompts, and automated scoring. The evaluation design compares
+verifier configurations on the same candidate answers using AUROC
+and joint false-acceptance rates at matched correct-answer
+acceptance rates. Final comparative results are pending.
+
+\textbf{Repository:}
+\href{https://github.com/Manas-33/CSCI-544-Course-Project}
+{Autoregressive--Diffusion Verification Project}
+
+\entry{Policy-Bounded Authorization and Approval Learning for Tool-Using LLM Agents}
+{September 2026--Present}
+{Graduates Rising in Data Science (GRIDS), USC}
+
+Researching policy-bounded authorization and approval learning for
+tool-using language-model agents. The project addresses whether an
+agent can reduce repeated approval requests without expanding the
+authority granted by its user. An external authorization controller
+evaluates proposed actions before tool execution, separating agent
+planning from permission enforcement. The system combines a deterministic Wall, a Laya-based Gatekeeper,
+an Approval Manager, and a contextual permission learner. The Wall
+enforces fixed constraints on tools, resources, recipients, and
+arguments. The Gatekeeper assesses actions against the original
+request and trusted evidence, producing structured
+\texttt{ALLOW}, \texttt{ASK}, or \texttt{BLOCK} decisions. Scoped
+grants support narrowly defined permission reuse, while the learner
+can select among eligible grants without overriding policy denials
+or mandatory confirmation.
+
+My primary responsibility has been the Gatekeeper workstream and
+its integration with the external permission controller. The
+project also includes AgentDojo-based evaluation and comparisons
+across unprotected, Wall-only, and Wall-plus-Gatekeeper settings.
+
+In a controlled evaluation containing 36 constructed action
+sequences and 504 permission-action checks per strategy, explicit
+scoped grants reduced repeated confirmation questions from 168 to
+139, a 17.3\% reduction. The contextual learner reduced them to 159,
+a 5.4\% reduction. All three strategies recorded zero forbidden
+dispatches within this constructed evaluation. A separate 12-case
+CPU inference check matched 10 of 12 provisional controller
+outcomes; the remaining two expected \texttt{ASK} cases were
+classified as \texttt{BLOCK}.
+
+These findings describe controlled scenarios rather than
+real-user utility or universal safety. Independent label review,
+calibration, and complete real-agent trajectory validation remain
+future work.
+
+\textbf{Links:}
+\href{https://github.com/AtharvaThorat/permission-that-learn}
+{Repository}
+\sep
+\href{https://atharvathorat.github.io/permission-that-learn/}
+{Research Overview}
+\sep
+\href{https://atharvathorat.github.io/permission-that-learn/results.html}
+{Results}
+
+\entry{Agentic Trust Evaluation Suite}
+{Planned}
+{USC AI Trust Lab --- Prospective Contribution}
+
+Preparing to contribute to an evaluation suite for tool-using
+agents that retrieve information, prepare responses, and perform
+authorized actions. The proposed suite evaluates task completion,
+tool safety, appropriate autonomy, transparency, efficiency, and
+guardrail compliance using controlled tasks and recorded action
+traces.
+
+The proposed implementation uses a Python evaluation harness,
+JSON test cases, JSONL traces, model adapters, and synthetic email
+and document fixtures. Test scenarios cover ambiguity, missing
+approval, changed scope, delegation, uncertain outcomes, stale
+memory, and prompt injection. This entry describes planned work;
+no implementation or experimental results are claimed.
+
+\textbf{Links:}
+\href{https://aiproducttrust.org/}{Lab Website}
+\sep
+\href{https://aiproducttrust.org/research}{Research Overview}
+
+\entry{Sharpness-Aware Minimization and Input-Space Stability}
+{2026--Present}
+{FoRT-ML Lab, University of Southern California}
+
+Investigating whether increased stability to small input
+perturbations contributes to the generalization benefits of
+Sharpness-Aware Minimization (SAM). The research compares standard
+stochastic gradient descent (SGD), SAM, and Input Gradient
+Regularization (IGR) to examine relationships among clean accuracy,
+input sensitivity, and approximate weight-space sharpness.
+
+A reduced reproduction on CIFAR-10 using WideResNet-28-10 for
+50 epochs achieved 96.24\% test accuracy with SAM compared with
+95.63\% for SGD. Test cross-entropy was 0.1138 for SAM and 0.1758
+for SGD. Training took approximately 8.72 hours and 2.53 hours,
+respectively. This reproduction used one random seed and a reduced
+training schedule.
+
+The main experiment trained ResNet-18 on CIFAR-100 for 100 epochs
+across three random seeds. SAM achieved
+$77.07 \pm 0.07$\% clean test accuracy compared with
+$76.43 \pm 0.30$\% for SGD. Mean input-gradient norms were
+$15.11 \pm 0.22$ for SAM and $17.93 \pm 0.52$ for SGD,
+corresponding to approximately 15.7\% lower input sensitivity.
+Approximate sharpness was lower on average for SAM, although the
+paired confidence interval for the difference included zero.
+All evaluated configurations recorded 0\% PGD-20 adversarial
+accuracy.
+
+The selected IGR configuration used $\lambda=0$ after the tested
+nonzero penalties substantially reduced validation accuracy.
+It therefore served as an additional SGD control rather than an
+active regularization treatment. The results associate SAM with
+lower input sensitivity but do not establish a causal explanation
+for its generalization improvement. Further work requires a
+better-calibrated nonzero IGR experiment.
+
+\entry{Mathematical Reasoning Under AI Assistance}
+{2026--Present}
+{FoRT-ML Lab, USC --- Research Proposal and Study Design}
+
+Developing a study of whether generative AI assistance makes
+engineering students' independently written mathematical
+solutions more similar in strategy, intermediate steps, and
+explanation structure. The project also examines whether this
+convergence supports conceptual understanding or encourages
+reproduction of familiar solution templates.
+
+Planned evaluation includes solution-path diversity, strategy
+selection, reconstruction of missing reasoning steps, detection
+of unsupported reasoning, and transfer to unfamiliar problems.
+Exploratory material includes undergraduate responses involving
+matrices, differential calculus, and integral calculus. Formal
+study procedures and participant/data protocols remain under
+development; no final empirical findings are claimed. Potential follow-on work will evaluate tutoring approaches that
+ask students to attempt a strategy or justify an intermediate step
+before receiving a complete solution, with independent reasoning
+and transfer as key outcomes.
+
+\section*{Research Presentation}
+
+\textbf{NCAIBIA 2025.}
+Research presentation at the National Conference on AI
+Applications, March 2025.
+
+\section*{Research Interests}
+
+My broader research goal is to build and evaluate reliable AI
+systems across model reasoning, agent actions, and human
+interaction. At the model level, I am interested in verification
+methods that reduce correlated errors and in understanding the
+mechanisms behind improved generalization. At the agent level,
+I study how user intent, explicit permissions, and verifiable
+evidence can govern autonomous actions. At the human level,
+I investigate how AI assistance influences independent reasoning
+and the transfer of learned knowledge.
+
+% Engineering projects, skills, and recognition.
+\section*{Engineering and Open-Source Projects}
+
+\entry{Trojan Compass}
+{2026}
+{Multi-Agent AI Companion for USC Students}
+
+An independent AI USC Hackathon prototype designed to help
+students navigate academics, careers, housing, and campus services
+through a source-grounded conversational interface. The system
+uses a planner/supervisor to coordinate specialist agents with
+typed, allow-listed tools over curated USC information. The architecture combines structured records and Pinecone-backed
+retrieval with metadata filtering and reranking. A verifier checks
+factual support, calculations, source coverage, and freshness.
+The backend uses FastAPI and LangGraph, while the frontend uses
+React and Vite with server-sent events for streamed responses.
+The repository includes 79 evaluation questions and search-quality
+fixtures. The prototype uses synthetic profiles and curated or
+public information.
+
+\textbf{Links:}
+\href{https://github.com/Siddharth-magesh/trojan-compass}
+{Repository}
+\sep
+\href{https://trojan-compass.siddharth-magesh.me/}
+{Project Website}
+
+\entry{Sentimatrix}
+{August 2024--June 2026}
+{Open-Source Multimodal Sentiment Intelligence Platform}
+
+Developed and published a reusable Python package for multimodal
+sentiment and emotion analysis. Integrated asynchronous data
+collection and processing with cloud and local LLM providers,
+CLI and REST interfaces, structured exports, and report generation.
+The project received first place at INNOTHAN 2024.
+
+\textbf{Links:}
+\href{https://github.com/Siddharth-magesh/Sentimatrix}
+{Repository}
+\sep
+\href{https://pypi.org/project/sentimatrix/}{PyPI Package}
+
+\entry{OSSARTH}
+{May 2024--March 2026}
+{LLM-Native Operating System Prototype}
+
+Proposed an operating-system architecture in which language models
+interpret user intent, plan tasks, and guide scheduling and
+resource management through hierarchical agents and Model Context
+Protocol tools over a Linux kernel. Built orchestration components
+and a simulated task-management prototype with a seven-panel
+system monitor.
+
+\section*{Technical and Research Skills}
+
+\textbf{Programming and Systems:}
+Python, asynchronous programming, package development, C++,
+CUDA (intermediate), Linux, Git, Docker, REST APIs, FastAPI,
+and Flask.
+
+\textbf{Machine Learning:}
+PyTorch, Hugging Face Transformers, model fine-tuning,
+transformer architectures, OpenCLIP, BLIP-2, YOLO,
+Vision Transformers, and multimodal learning.
+
+\textbf{LLM and Agent Systems:}
+Multi-agent orchestration, LangGraph, tool calling, Model Context
+Protocol, LLM routing, provider integration, retrieval-augmented
+generation, permission-aware execution, and action validation.
+
+\textbf{Evaluation and Experimentation:}
+Benchmark design, paired comparisons, AUROC, error analysis,
+controlled experiments, ablation studies, calibration concepts,
+reproducible runs, and automated testing.
+
+\textbf{Data and Infrastructure:}
+Data preprocessing, batch inference, caching, structured logging,
+pipeline orchestration, Pinecone, AWS, NVIDIA DGX A100,
+and Jetson Nano.
+
+\textbf{Backend Development:}
+Node.js, Express.js, MongoDB, MERN stack, authentication,
+role-based access control, and CI/CD.
+
+\section*{Awards and Recognition}
+
+\textbf{Inquisitive Innovator Award, Riddhi-26}
+\hfill March 2026\\
+Recognized for research and product development at
+Velammal Engineering College.
+
+\textbf{First Place, INNOTHAN 2024}
+\hfill September 2024\\
+Awarded for Sentimatrix at KCG College of Technology.
+
+\section*{Certifications and Additional Training}
+
+\textbf{TensorFlow for AI, ML, and Deep Learning}
+--- Coursera \hfill November 2024
+
+\textbf{Generative AI with Large Language Models}
+--- Coursera \hfill August 2024
+
+\textbf{Natural Language Processing}
+--- Four-Course Specialization, Coursera \hfill July 2024
+
+\end{document}
