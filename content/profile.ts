@@ -8,17 +8,17 @@ export const profile = {
   resume: "/resume-siddharth-magesh.pdf",
   resumeLabel: "Résumé (PDF)",
   introduction: [
-    "I’m a master’s student in Computer Science at the University of Southern California, working at the intersection of language-model verification, multimodal learning, and agentic systems. My current research examines autoregressive–diffusion complementarity, verifier error correlation, and calibration under constrained inference budgets. Through GRIDS, I’m also developing permission mechanisms that reconcile adaptive agent behavior with explicit user-defined boundaries.",
+    "I’m a master’s student in Computer Science at the University of Southern California with a background in Artificial Intelligence and Data Science. My research spans trustworthy AI, language-model verification, agent authorization, and optimization and generalization. Current projects investigate verifier diversity across autoregressive and diffusion models, policy-bounded permissions for tool-using agents through GRIDS, and input-space stability in Sharpness-Aware Minimization.",
     "Previously, at IIT Madras’s Sudha Gopalakrishnan Brain Centre, I adapted language and vision-language models for computational neuroscience and digital histology. My engineering experience spans resource-constrained perception, hierarchical agent orchestration, reusable Python infrastructure, and production backend architecture, connecting model-level experimentation with dependable system design.",
   ],
 }
 export const education = [
-  { name: "University of Southern California", degree: "M.S. Computer Science", date: "2026–2028", detail: "Expected May 2028 · Los Angeles, California" },
+  { name: "University of Southern California", degree: "M.S. Computer Science", date: "2026–2028", detail: "Expected May 2028 · Los Angeles, California · Coursework: Machine Learning (CSCI 567), Natural Language Processing (CSCI 544)" },
   { name: "Velammal Engineering College, Anna University", degree: "B.Tech, Artificial Intelligence and Data Science", date: "2026", detail: "Honors in Full Stack Development" },
   { name: "Indian Institute of Technology Madras", degree: "Diploma in Data Science", date: "2022–2026", detail: "" },
 ]
 export const experience = [
-  { name: "Graduates Rising in Data Science (GRIDS)", role: "Member", date: "Oct 2026–Present", location: "Los Angeles, California", summary: "Developing Permissions That Learn: fixed user-defined boundaries, a decision gatekeeper, and approval-learning memory for AI agents. Evaluating interruptions, unauthorized actions, and permission creep in simulated AgentDojo tasks." },
+  { name: "Graduates Rising in Data Science (GRIDS), USC", role: "Researcher", date: "Sep 2026–Present", location: "Los Angeles, California", summary: "Developing Policy-Bounded Authorization and Approval Learning for Tool-Using LLM Agents. Leading the Gatekeeper workstream and its integration with an external permission controller, with evaluation of scoped approvals, policy enforcement, and agent-action validation.", slug: "policy-bounded-authorization" },
   { name: "Sudha Gopalakrishnan Brain Centre, IIT Madras", role: "LLM Researcher", date: "Dec 2025–Feb 2026", location: "Chennai, India", summary: "Adapted LLMs and vision-language models for computational neuroscience and digital histology. Built pipelines for Nissl/H&E imagery, MRI-linked data, and biomedical annotations, covering alignment, fine-tuning, inference, and evaluation on NVIDIA DGX A100 infrastructure.", slug: "multimodal-neuroscience" },
   { name: "WebOps Club, Velammal Engineering College", role: "Vice Chairman & Lead Backend Developer", date: "Feb 2025–Feb 2026", location: "Chennai, India", summary: "Helped lead a 17-member team building the college’s production website. Architected Node.js/Express/MongoDB services and 50+ REST endpoints, with authentication, AWS deployment, CI/CD, monitoring, and security controls; established reviews, documentation, and successor mentoring.", slug: "vec-website" },
   { name: "Youth Red Cross, Velammal Engineering College", role: "Technical leadership & community service", date: "Nov 2022–Oct 2025", location: "Chennai, India", summary: "Progressed through three roles spanning community programs, volunteer coordination, and software development.", slug: "life-connect", roles: [
@@ -39,6 +39,7 @@ export const serviceRoles = [
   { role: "Technical Head", date: "Aug 2024–Oct 2025", description: "Built technical tools, automation, and internal software, including blood-donation platform work." },
 ]
 export const award = { title: "Inquisitive Innovator Award", context: "Riddhi-26 · Velammal Engineering College", date: "March 2026", description: "Recognition for research and product development." }
+export const competitionAward = { title: "First Place, INNOTHAN 2024", context: "KCG College of Technology", date: "September 2024", description: "Awarded for Sentimatrix." }
 export const credentials = [
   { title: "Natural Language Processing", type: "Four-course specialization", issuer: "DeepLearning.AI · Coursera", date: "July 2024", href: "/CERTIFICATIONS/professional certificates/NLP/Coursera NLP.pdf", selected: true },
   { title: "Generative AI with Large Language Models", type: "Course", issuer: "DeepLearning.AI & Amazon Web Services · Coursera", date: "August 2024", href: "/CERTIFICATIONS/professional certificates/GenAI.pdf", selected: true },

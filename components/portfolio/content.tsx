@@ -1,6 +1,6 @@
 import Link from "next/link"
 import type { ReactNode } from "react"
-import { credentials, education, experience, organizations, profile, award } from "@/content/profile"
+import { credentials, education, experience, organizations, profile, award, competitionAward } from "@/content/profile"
 import { type WorkEntry, workPath } from "@/content/work"
 
 export function ContactLinks() {
@@ -18,7 +18,7 @@ export function WorkList({ entries }: { entries: WorkEntry[] }) {
     {!entry.title.includes("Language") && <div className="work-subtitle">{entry.subtitle}</div>}
     <div className="meta"><span className="status">{entry.status}</span>{entry.context && ` · ${entry.context}`}{entry.date && ` · ${entry.date}`}</div>
     <p>{entry.summary}</p>
-    {entry.homepage && <div className="work-links">{entry.links.map(link => <a key={link.href} href={link.href}>{link.label} ↗</a>)}</div>}
+    {entry.homepage && entry.links.length > 0 && <div className="work-links">{entry.links.map(link => <a key={link.href} href={link.href}>{link.label} ↗</a>)}</div>}
   </article>)}</>
 }
 export function Education() {
@@ -42,7 +42,7 @@ export function Organizations() {
   </article>)}</>
 }
 export function Award() {
-  return <article className="row"><h3>{award.title}</h3><p className="meta">{award.context} · {award.date}</p><p>{award.description}</p></article>
+  return <>{[award, competitionAward].map(item => <article className="row" key={item.title}><h3>{item.title}</h3><p className="meta">{item.context} · {item.date}</p><p>{item.description}</p></article>)}</>
 }
 export function Credentials({ selected = false }: { selected?: boolean }) {
   return <ul className="credentials">{credentials.filter(item => !selected || item.selected).map(item => <li key={item.title}>

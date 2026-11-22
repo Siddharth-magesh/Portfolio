@@ -60,8 +60,8 @@ try {
       assert.equal(overflow, false, `${route} overflows at ${width}`)
       assert.equal(await page.locator('h1').count(), 1, `${route}: heading hierarchy`)
       if (route === '/') {
-        assert.equal(await page.locator('#research .work-entry').count(), 2)
-        assert.equal(await page.locator('#projects .work-entry').count(), 3)
+        assert.equal(await page.locator('#research .work-entry').count(), 4)
+        assert.equal(await page.locator('#projects .work-entry').count(), 4)
         assert.equal(await page.locator('#awards').count(), 1)
         assert.equal(await page.locator('#overview #awards').count(), 1)
         const awards = await page.locator('#awards').boundingBox()

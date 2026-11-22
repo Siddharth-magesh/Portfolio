@@ -8,9 +8,11 @@ export default function About() {
     <section><h2>Education</h2><Education /><p className="meta">B.Tech CGPA: 8.97/10.0</p></section>
     <section><h2>Technical focus</h2><ul>
       <li>Language-model reasoning, verification, calibration, and inference constraints.</li>
+      <li>Policy-bounded agent authorization, scoped approvals, and action validation.</li>
+      <li>Optimization and generalization: SAM, input sensitivity, controlled experiments, and paired comparisons.</li>
       <li>PyTorch, Hugging Face, and vision-language model adaptation.</li>
       <li>Python package development, asynchronous workflows, logging, caching, and batch pipelines.</li>
-      <li>Multi-agent orchestration, MCP tool integration, and retrieval-augmented generation.</li>
+      <li>Multi-agent orchestration, LangGraph, MCP tool integration, and Pinecone-backed retrieval.</li>
       <li>REST APIs and production backend engineering; intermediate C++ and CUDA.</li>
     </ul></section><section><h2>Get in touch</h2><p>I’m based in Los Angeles and welcome conversations about research and engineering collaborations.</p><ContactLinks /></section>
   </Document>
