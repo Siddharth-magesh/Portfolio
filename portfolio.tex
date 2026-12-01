@@ -77,8 +77,8 @@ Science. Research interests include trustworthy AI, language-model
 verification, agent authorization, optimization and generalization,
 and human--AI reasoning. Current projects investigate verifier
 diversity across autoregressive and diffusion language models,
-policy-bounded permissions for tool-using agents, input-space
-stability in Sharpness-Aware Minimization, and the influence of
+policy-bounded permissions for tool-using agents, second-order
+corrections in Sharpness-Aware Minimization, and the influence of
 AI-assisted learning on independent mathematical reasoning. Previous research experience includes adapting vision--language
 models to large-scale neuroscience imaging at the Sudha
 Gopalakrishnan Brain Centre, IIT Madras. Engineering experience spans
@@ -125,7 +125,7 @@ and agent-action validation.
 {2026--Present}
 {Researcher}
 
-Investigating input-space stability and generalization in
+Investigating second-order corrections and radius selection in
 Sharpness-Aware Minimization, and developing a study of how
 generative AI assistance affects independent mathematical
 reasoning and transfer.
@@ -282,42 +282,42 @@ no implementation or experimental results are claimed.
 \sep
 \href{https://aiproducttrust.org/research}{Research Overview}
 
-\entry{Sharpness-Aware Minimization and Input-Space Stability}
+\entry{Revisiting Second-Order Corrections in Sharpness-Aware Minimization}
 {2026--Present}
 {FoRT-ML Lab, University of Southern California}
 
-Investigating whether increased stability to small input
-perturbations contributes to the generalization benefits of
-Sharpness-Aware Minimization (SAM). The research compares standard
-stochastic gradient descent (SGD), SAM, and Input Gradient
-Regularization (IGR) to examine relationships among clean accuracy,
-input sensitivity, and approximate weight-space sharpness.
+Investigating whether perturbation-radius selection helps explain
+the generalization degradation reported when retaining second-order
+corrections in Sharpness-Aware Minimization (SAM). Standard SAM
+treats its normalized-gradient perturbation as constant during the
+outer update; the corrected formulation differentiates through that
+perturbation. The project examines whether independently selecting
+the radius changes the comparison between these update rules.
 
-A reduced reproduction on CIFAR-10 using WideResNet-28-10 for
-50 epochs achieved 96.24\% test accuracy with SAM compared with
-95.63\% for SGD. Test cross-entropy was 0.1138 for SAM and 0.1758
-for SGD. Training took approximately 8.72 hours and 2.53 hours,
-respectively. This reproduction used one random seed and a reduced
-training schedule.
+Developed a unified derivation of standard SAM and its chain-rule
+correction, expressed using Hessian--vector products. The analysis
+distinguishes differentiation of the approximate perturbed loss
+from the gradient of the exact minimax objective. Under local
+smoothness assumptions and a nonzero gradient, the correction has
+leading dependence of order $\rho^2$, which can vanish in special
+geometries, motivating a controlled study of radius selection.
 
-The main experiment trained ResNet-18 on CIFAR-100 for 100 epochs
-across three random seeds. SAM achieved
-$77.07 \pm 0.07$\% clean test accuracy compared with
-$76.43 \pm 0.30$\% for SGD. Mean input-gradient norms were
-$15.11 \pm 0.22$ for SAM and $17.93 \pm 0.52$ for SGD,
-corresponding to approximately 15.7\% lower input sensitivity.
-Approximate sharpness was lower on average for SAM, although the
-paired confidence interval for the difference included zero.
-All evaluated configurations recorded 0\% PGD-20 adversarial
-accuracy.
+Designed a proposed CIFAR-10 comparison using WideResNet-28-10
+for 50 epochs. Both methods will first use a shared radius of
+$\rho=0.05$, then independently select from
+$\{0.01, 0.025, 0.05, 0.1\}$ under equal validation-search budgets.
+Architecture, data splits, augmentation, optimizer, and sub-batch
+structure will remain matched. Confirmation will use three to five
+prespecified paired seeds, with test data reserved until model
+selection is complete.
 
-The selected IGR configuration used $\lambda=0$ after the tested
-nonzero penalties substantially reduced validation accuracy.
-It therefore served as an additional SGD control rather than an
-active regularization treatment. The results associate SAM with
-lower input sensitivity but do not establish a causal explanation
-for its generalization improvement. Further work requires a
-better-calibrated nonzero IGR experiment.
+Planned evaluation combines classification performance with
+gradient alignment, correction magnitude, local loss sensitivity,
+sharpness, runtime, and memory use. The study tests whether radius
+selection reduces the corrected method's disadvantage without
+assuming improvement. Experiments remain proposed; numerical
+benchmarks reviewed in the project belong to prior work, and no
+new empirical findings are claimed.
 
 \entry{Mathematical Reasoning Under AI Assistance}
 {2026--Present}
